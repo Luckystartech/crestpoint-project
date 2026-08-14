@@ -183,7 +183,7 @@ pytest -v
 
 ---
 
-## 🤖 AI Tools & Engineering Judgement
+## 🤖 How AI was used in this project
 
 As encouraged by the assessment brief, AI tools and modern AI-assisted workflows were utilized throughout the project:
 
