@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Sidebar / Nav */
+  --color-sidebar-bg: #FFFFFF;
+  --color-sidebar-active: #FFF3E0;
+  --color-sidebar-active-text: #E65100;
+  --color-sidebar-text: #64748B;
+
+  /* Status Badges */
+  --color-status-compliant: #22C55E;
+  --color-status-compliant-bg: #F0FDF4;
+  --color-status-action: #F59E0B;
+  --color-status-action-bg: #FFFBEB;
+  --color-status-expired: #EF4444;
+  --color-status-expired-bg: #FEF2F2;
+  --color-status-pending: #6B7280;
+  --color-status-pending-bg: #F3F4F6;
+
+  /* Backgrounds */
+  --color-page-bg: #F8FAFC;
+  --color-card-bg: #FFFFFF;
+  --color-card-border: #E5E7EB;
+  --color-warning-banner: #FEE2E2;
+
+  /* Text */
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+
+  /* Accents */
+  --color-accent-primary: #111827;
+  --color-accent-danger: #EF4444;
+  --color-accent-success: #22C55E;
+
+  /* Avatar palette */
+  --color-avatar-blue: #DBEAFE;
+  --color-avatar-purple: #E9D5FF;
+  --color-avatar-green: #D1FAE5;
+  --color-avatar-yellow: #FEF3C7;
+
+  /* Font */
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Base resets */
+body {
+  background: var(--color-page-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 3px;
+}
